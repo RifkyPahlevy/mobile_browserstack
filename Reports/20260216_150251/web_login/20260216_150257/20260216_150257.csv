@@ -1,0 +1,6 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+web_login,Chrome 144.0.7559.133,,,16-02-2026 15:03:02,16-02-2026 15:03:09,7.269s,PASSED
+,,,,,,,
+Test Cases/Login - Copy (1),Chrome 144.0.7559.133,,,16-02-2026 15:03:02,16-02-2026 15:03:09,7.099s,PASSED
+"openBrowser(""https://academy.katalon.com/"")",Chrome 144.0.7559.133,,,16-02-2026 15:03:02,16-02-2026 15:03:07,4.328s,PASSED
+closeBrowser(),Chrome 144.0.7559.133,,,16-02-2026 15:03:07,16-02-2026 15:03:09,2.622s,PASSED

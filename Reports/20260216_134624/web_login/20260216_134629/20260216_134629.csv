@@ -1,0 +1,7 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+web_login,Chrome 144.0.7559.133,,,16-02-2026 13:46:31,16-02-2026 13:46:37,5.965s,PASSED
+,,,,,,,
+Test Cases/Login - Copy (1),Chrome 144.0.7559.133,,,16-02-2026 13:46:31,16-02-2026 13:46:37,5.793s,PASSED
+"DATA BINDING - {""(Default) login"":""Rifky""}",,,,,,,
+"openBrowser(""https://academy.katalon.com/"")",Chrome 144.0.7559.133,,,16-02-2026 13:46:31,16-02-2026 13:46:37,5.523s,PASSED
+closeBrowser(),Chrome 144.0.7559.133,,,16-02-2026 13:46:37,16-02-2026 13:46:37,0.112s,PASSED

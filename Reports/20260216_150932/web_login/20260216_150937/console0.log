@@ -1,0 +1,98 @@
+2026-02-16 15:09:42.515 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: /Applications/Katalon Studio Enterprise.app/Contents/Eclipse/configuration/org.eclipse.osgi/131/0/.cp/resources/logback/logback-execution.xml
+2026-02-16 15:09:42.517 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: /Users/avows/Katalon Studio/katalon_testing/Include/config/log.properties
+2026-02-16 15:09:42.563 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/web_login
+2026-02-16 15:09:42.597 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Rifky Pahlevy
+2026-02-16 15:09:42.597 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Katalon Certification
+2026-02-16 15:09:42.597 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = avows - 192.168.18.41
+2026-02-16 15:09:42.598 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2026-02-16 15:09:42.598 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.18.41
+2026-02-16 15:09:42.598 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.1.0
+2026-02-16 15:09:42.747 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-16 15:09:42.747 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login - Copy (1)
+2026-02-16 15:09:42.897 DEBUG testcase.Login - Copy (1)                - 1: openBrowser("https://academy.katalon.com/")
+2026-02-16 15:09:42.973 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['browserVersion', '146']
+2026-02-16 15:09:42.974 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['browserName', 'chrome']
+2026-02-16 15:09:42.976 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['platformName', 'windows']
+2026-02-16 15:09:42.976 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['katalon:options', '{metadata={organizationId=3203247, accountId=1644401, channel=kse;v=10.4.1, projectId=3166318}, tunnelId=, executionMode=queue, browserVersionType=Dev, usingTunnel=true}']
+2026-02-16 15:09:42.988 INFO  c.k.k.core.webui.driver.DriverFactory    - Connecting to remote web server 'testcloud.katalon.com/hub' with type 'Selenium'
+2026-02-16 15:09:43.073 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-02-16 15:10:29.595 WARN  c.k.k.core.webui.driver.DriverFactory    - Your browser version or type does not support the BiDirectional WebDriver Protocol which is required for Smart Locator functionality. Please update your browser or switch to a compatible one.
+2026-02-16 15:10:29.595 WARN  c.k.k.core.webui.driver.DriverFactory    - Your browser version or type does not support the BiDirectional WebDriver Protocol which is required for Smart Locator functionality. Please update your browser or switch to a compatible one.
+2026-02-16 15:10:29.596 WARN  c.k.k.core.webui.driver.DriverFactory    - Your browser version or type does not support the BiDirectional WebDriver Protocol which is required for Smart Locator functionality. Please update your browser or switch to a compatible one.
+2026-02-16 15:10:29.720 INFO  c.k.k.core.webui.driver.DriverFactory    - browserVersionType = Dev
+2026-02-16 15:10:29.720 INFO  c.k.k.core.webui.driver.DriverFactory    - remoteDriverUrl = testcloud.katalon.com/hub
+2026-02-16 15:10:29.720 INFO  c.k.k.core.webui.driver.DriverFactory    - remoteOS = Windows
+2026-02-16 15:10:29.722 INFO  c.k.k.core.webui.driver.DriverFactory    - desiredCapabilities = {
+  "timeouts": {
+    "implicit": 0,
+    "pageLoad": 300000,
+    "script": 30000
+  },
+  "se:cdpEnabled": false,
+  "goog:chromeOptions": {
+    "debuggerAddress": "localhost:9225"
+  },
+  "webauthn:extension:credBlob": true,
+  "acceptInsecureCerts": false,
+  "browserVersion": "146.0.7670.2",
+  "fedcm:accounts": true,
+  "kt:requestId": "2d30fba3-1a40-4208-aa62-3812f3fffb5e",
+  "browserName": "chrome",
+  "platformName": "WINDOWS",
+  "setWindowRect": true,
+  "webauthn:extension:largeBlob": true,
+  "networkConnectionEnabled": false,
+  "chrome": {
+    "chromedriverVersion": "146.0.7670.2 (e1b69f3442bc215bd78dc42426c6b3232b5cd8be-refs/branch-heads/7670@{#4})",
+    "userDataDir": "C:\\Windows\\SystemTemp\\scoped_dir3392_507989416"
+  },
+  "goog:processID": 8432,
+  "kt:rid": "2d30fba3-1a40-4208-aa62-3812f3fffb5e",
+  "pageLoadStrategy": "normal",
+  "unhandledPromptBehavior": "dismiss and notify",
+  "strictFileInteractability": false,
+  "se:bidiEnabled": false,
+  "proxy": {
+    "proxyType": "UNSPECIFIED",
+    "autodetect": false
+  },
+  "webauthn:extension:minPinLength": true,
+  "webauthn:extension:prf": true,
+  "katalon:caps": {
+    "executionId": "8ce1f5ae-c480-4d6f-80d4-18e5f18ba8d8",
+    "executionSessionId": "2d30fba3-1a40-4208-aa62-3812f3fffb5e"
+  },
+  "katalon:options": {
+    "executionId": "8ce1f5ae-c480-4d6f-80d4-18e5f18ba8d8",
+    "executionMode": "queue",
+    "executionSessionId": "2d30fba3-1a40-4208-aa62-3812f3fffb5e",
+    "group": "89495be2-6546-4058-9be9-2b10b8d58ae4",
+    "metadata": {
+      "usingTunnel": false,
+      "accountUuid": "4048387f-9a40-4f29-b7c6-7b56c6641367",
+      "organizationId": "3203247",
+      "projectId": "3166318",
+      "channel": "kse;v\u003d10.4.1"
+    },
+    "runFromTestCloud": true,
+    "tenant": "KatalonStudio",
+    "tunnelMetadataId": "527851e5-8717-49eb-8ef2-9a64b7acaa4f",
+    "userId": 1830230,
+    "usingTunnel": true
+  },
+  "webauthn:virtualAuthenticators": true
+}
+2026-02-16 15:10:29.723 INFO  c.k.k.core.webui.driver.DriverFactory    - katalon:caps = {
+  "executionId": "8ce1f5ae-c480-4d6f-80d4-18e5f18ba8d8",
+  "executionSessionId": "2d30fba3-1a40-4208-aa62-3812f3fffb5e"
+}
+2026-02-16 15:10:29.723 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ae3673f37edbe6edf259e13c3d7546ca
+2026-02-16 15:10:29.723 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7670.2
+2026-02-16 15:10:29.724 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-02-16 15:10:29.724 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-02-16 15:10:29.727 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-02-16 15:10:39.185 DEBUG testcase.Login - Copy (1)                - 2: closeBrowser()
+2026-02-16 15:10:41.006 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login - Copy (1)
+2026-02-16 15:10:41.028 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-02-16 15:10:41.028 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/web_login
+2026-02-16 15:10:41.028 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

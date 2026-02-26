@@ -1,0 +1,108 @@
+2026-02-19 13:56:11.532 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: /Applications/Katalon Studio Enterprise.app/Contents/Eclipse/configuration/org.eclipse.osgi/131/0/.cp/resources/logback/logback-execution.xml
+2026-02-19 13:56:11.533 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: /Users/avows/Katalon Studio/katalon_testing/Include/config/log.properties
+2026-02-19 13:56:11.576 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/web_login
+2026-02-19 13:56:11.613 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Rifky Pahlevy
+2026-02-19 13:56:11.613 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Katalon Certification
+2026-02-19 13:56:11.614 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = avows - 192.168.10.143
+2026-02-19 13:56:11.614 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2026-02-19 13:56:11.614 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.10.143
+2026-02-19 13:56:11.614 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.1.0
+2026-02-19 13:56:11.773 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-19 13:56:11.774 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_12
+2026-02-19 13:56:11.931 DEBUG testcase.Login_12                        - 1: openBrowser("")
+2026-02-19 13:56:12.005 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-02-19 13:56:12.025 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Feb 19, 2026 1:56:14 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+Feb 19, 2026 1:56:14 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 145.0.7632.77. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-02-19 13:56:15.240 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 86347c21f3af21e4b5a82138cad298b1
+2026-02-19 13:56:15.240 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 145.0.7632.77
+2026-02-19 13:56:15.240 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-02-19 13:56:15.240 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-02-19 13:56:15.244 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-02-19 13:56:15.262 DEBUG testcase.Login_12                        - 2: navigateToUrl("https://practicetestautomation.com/practice-test-login/")
+2026-02-19 13:56:17.462 DEBUG testcase.Login_12                        - 3: setText(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/input_Username_username"), "student")
+2026-02-19 13:56:19.655 DEBUG testcase.Login_12                        - 4: click(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/b"))
+2026-02-19 13:56:19.952 DEBUG testcase.Login_12                        - 5: setEncryptedText(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/input_Password_password"), "p4y+y39Ir5PJb2ispxT0Ew==")
+2026-02-19 13:56:20.240 DEBUG testcase.Login_12                        - 6: click(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/button_Password_submit"))
+2026-02-19 13:56:21.268 DEBUG testcase.Login_12                        - 7: closeBrowser()
+2026-02-19 13:56:21.366 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_12
+2026-02-19 13:56:21.369 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-19 13:56:21.369 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_12
+2026-02-19 13:56:21.377 DEBUG testcase.Login_12                        - 1: openBrowser("")
+2026-02-19 13:56:21.379 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-02-19 13:56:21.380 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Feb 19, 2026 1:56:22 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+Feb 19, 2026 1:56:22 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 145.0.7632.77. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-02-19 13:56:22.677 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 3732258f88cfa84f954e4122215d3888
+2026-02-19 13:56:22.677 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 145.0.7632.77
+2026-02-19 13:56:22.678 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-02-19 13:56:22.678 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-02-19 13:56:22.678 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-02-19 13:56:22.686 DEBUG testcase.Login_12                        - 2: navigateToUrl("https://practicetestautomation.com/practice-test-login/")
+2026-02-19 13:56:24.452 DEBUG testcase.Login_12                        - 3: setText(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/input_Username_username"), "student")
+2026-02-19 13:56:27.392 DEBUG testcase.Login_12                        - 4: click(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/b"))
+2026-02-19 13:56:27.658 DEBUG testcase.Login_12                        - 5: setEncryptedText(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/input_Password_password"), "p4y+y39Ir5PJb2ispxT0Ew==")
+2026-02-19 13:56:27.943 DEBUG testcase.Login_12                        - 6: click(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/button_Password_submit"))
+2026-02-19 13:56:29.688 DEBUG testcase.Login_12                        - 7: closeBrowser()
+2026-02-19 13:56:29.786 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_12
+2026-02-19 13:56:29.788 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-19 13:56:29.788 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_12
+2026-02-19 13:56:29.796 DEBUG testcase.Login_12                        - 1: openBrowser("")
+2026-02-19 13:56:29.797 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-02-19 13:56:29.798 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Feb 19, 2026 1:56:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+Feb 19, 2026 1:56:30 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 145.0.7632.77. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-02-19 13:56:30.953 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ee878aaddf26c2d5223c8c7975243cd5
+2026-02-19 13:56:30.953 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 145.0.7632.77
+2026-02-19 13:56:30.954 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-02-19 13:56:30.954 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-02-19 13:56:30.954 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-02-19 13:56:30.961 DEBUG testcase.Login_12                        - 2: navigateToUrl("https://practicetestautomation.com/practice-test-login/")
+2026-02-19 13:56:31.857 DEBUG testcase.Login_12                        - 3: setText(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/input_Username_username"), "student")
+2026-02-19 13:56:33.786 DEBUG testcase.Login_12                        - 4: click(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/b"))
+2026-02-19 13:56:34.055 DEBUG testcase.Login_12                        - 5: setEncryptedText(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/input_Password_password"), "p4y+y39Ir5PJb2ispxT0Ew==")
+2026-02-19 13:56:34.331 DEBUG testcase.Login_12                        - 6: click(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/button_Password_submit"))
+2026-02-19 13:56:35.303 DEBUG testcase.Login_12                        - 7: closeBrowser()
+2026-02-19 13:56:35.393 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_12
+2026-02-19 13:56:35.394 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-19 13:56:35.395 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_12
+2026-02-19 13:56:35.401 DEBUG testcase.Login_12                        - 1: openBrowser("")
+2026-02-19 13:56:35.402 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-02-19 13:56:35.403 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Feb 19, 2026 1:56:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+Feb 19, 2026 1:56:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 145.0.7632.77. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-02-19 13:56:36.656 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5ba59098e337b95df82fc64a9cc556d0
+2026-02-19 13:56:36.656 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 145.0.7632.77
+2026-02-19 13:56:36.656 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-02-19 13:56:36.656 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-02-19 13:56:36.656 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-02-19 13:56:36.663 DEBUG testcase.Login_12                        - 2: navigateToUrl("https://practicetestautomation.com/practice-test-login/")
+2026-02-19 13:56:39.666 DEBUG testcase.Login_12                        - 3: setText(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/input_Username_username"), "student")
+2026-02-19 13:56:40.265 DEBUG testcase.Login_12                        - 4: click(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/b"))
+2026-02-19 13:56:40.551 DEBUG testcase.Login_12                        - 5: setEncryptedText(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/input_Password_password"), "p4y+y39Ir5PJb2ispxT0Ew==")
+2026-02-19 13:56:40.848 DEBUG testcase.Login_12                        - 6: click(findTestObject("Object Repository/web_practice/Page_Test Login  Practice Test Automation/button_Password_submit"))
+2026-02-19 13:56:41.760 DEBUG testcase.Login_12                        - 7: closeBrowser()
+2026-02-19 13:56:41.852 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_12
+2026-02-19 13:56:41.854 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-19 13:56:41.854 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_12
+2026-02-19 13:56:41.863 DEBUG testcase.Login_12                        - 1: openBrowser("")
+2026-02-19 13:56:41.865 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-02-19 13:56:41.866 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Feb 19, 2026 1:56:42 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 145
+Feb 19, 2026 1:56:42 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 145.0.7632.77. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-02-19 13:56:42.672 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 3a3a58cab22136fa01f77a547f02bc25
+2026-02-19 13:56:42.672 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 145.0.7632.77
+2026-02-19 13:56:42.672 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-02-19 13:56:42.672 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-02-19 13:56:42.673 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-02-19 13:56:42.681 DEBUG testcase.Login_12                        - 2: navigateToUrl("https://practicetestautomation.com/practice-test-login/")

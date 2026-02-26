@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/collect_web_login",
+  "name": "collect_web_login",
+  "reportFolder": "/Users/avows/Desktop/Katalon Certification/Reports/20260216_134544/collect_web_login/20260216_134544",
+  "startTime": 1771224350611,
+  "endTime": 1771224356040,
+  "totalPassedTestCases": "1",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "0",
+  "totalTestCases": "1",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

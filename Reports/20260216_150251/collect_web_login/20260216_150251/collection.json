@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/collect_web_login",
+  "name": "collect_web_login",
+  "reportFolder": "/Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150251/collect_web_login/20260216_150251",
+  "startTime": 1771228981619,
+  "endTime": 1771229039271,
+  "totalPassedTestCases": "1",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "1",
+  "totalTestCases": "2",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

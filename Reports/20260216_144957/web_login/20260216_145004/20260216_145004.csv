@@ -1,0 +1,5 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+web_login,,,,16-02-2026 14:50:09,16-02-2026 14:51:16,1m - 7.089s,FAILED
+,,,,,,,
+Test Cases/Login - Copy (1),,,,16-02-2026 14:51:11,16-02-2026 14:51:16,4.901s,FAILED
+"openBrowser(""https://academy.katalon.com/"")",,,,16-02-2026 14:51:11,16-02-2026 14:51:16,4.857s,FAILED

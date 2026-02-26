@@ -1,0 +1,262 @@
+2026-02-23 11:58:25.472 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: /Users/avows/Katalon/Katalon_Runtime_Engine/Katalon Studio Engine.app/Contents/Eclipse/configuration/org.eclipse.osgi/104/0/.cp/resources/logback/logback-execution.xml
+2026-02-23 11:58:25.476 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: /Users/avows/Katalon Studio/katalon_testing/Include/config/log.properties
+2026-02-23 11:58:26.332 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/web_login
+2026-02-23 11:58:26.421 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Rifky Pahlevy
+2026-02-23 11:58:26.422 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Katalon Certification
+2026-02-23 11:58:26.424 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = avows - 192.168.10.111
+2026-02-23 11:58:26.424 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2026-02-23 11:58:26.424 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.10.111
+2026-02-23 11:58:26.425 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.2.0
+2026-02-23 11:58:26.890 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:26.890 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.265 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.275 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.304 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.307 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.310 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.310 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.332 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.335 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.337 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.337 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.355 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.357 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.361 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.361 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.378 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.382 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.386 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.386 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.402 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.404 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.410 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.410 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.425 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.429 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.434 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.434 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.445 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.448 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.454 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.454 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.464 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.466 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.470 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.470 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.480 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.483 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.488 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.488 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.504 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.507 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.515 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.516 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.536 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.537 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.543 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.543 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.563 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.568 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.576 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.577 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.618 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.623 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.632 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.632 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.653 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.658 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.668 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.670 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.692 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.697 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.704 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.705 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.712 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.718 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.723 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.723 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.733 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.735 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.736 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.736 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.770 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.778 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.786 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.787 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.833 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.839 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.850 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.850 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.888 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.896 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.906 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.906 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.938 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.946 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.954 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.954 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.960 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.961 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.964 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.964 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.972 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.975 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.977 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.977 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:27.986 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:27.988 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:27.993 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:27.993 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.002 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.004 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.007 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.007 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.024 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.027 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.032 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.032 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.053 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.060 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.067 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.067 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.091 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.095 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.102 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.103 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.113 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.115 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.120 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.129 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.130 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.133 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.133 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.143 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.144 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.148 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.149 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.157 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.158 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.162 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.162 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.173 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.175 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.182 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.182 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.196 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.199 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.203 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.203 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.212 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.215 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.219 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.219 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.232 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.234 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.239 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.239 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.268 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.270 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.274 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.275 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.291 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.294 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.296 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.296 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.304 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.306 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.311 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.311 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.334 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.336 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.339 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.339 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.353 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.369 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.378 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.378 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.399 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.404 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.410 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.411 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.420 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.422 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.425 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.425 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.433 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.437 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.445 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.445 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.455 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.456 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.461 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.461 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.469 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.471 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.476 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.476 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.485 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.486 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.488 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.488 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.495 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.496 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.499 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-23 11:58:28.500 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_17
+2026-02-23 11:58:28.506 DEBUG testcase.Login_17                        - 1: println("Ngelog")
+Ngelog
+2026-02-23 11:58:28.507 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_17
+2026-02-23 11:58:28.574 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-02-23 11:58:28.574 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/web_login
+2026-02-23 11:58:28.574 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

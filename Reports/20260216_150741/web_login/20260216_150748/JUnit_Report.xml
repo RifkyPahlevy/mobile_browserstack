@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="web_login" time="17.538" tests="1" failures="0" errors="0">
+   <testsuite name="web_login" tests="1" failures="0" errors="0" time="17.538" skipped="0" timestamp="2026-02-16T08:08:01.676Z" hostname="avows - 192.168.18.41" id="Test Suites/web_login">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150741/web_login/20260216_150748"/>
+         <property name="logFiles" value="/Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150741/web_login/20260216_150748/execution0.log, /Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150741/web_login/20260216_150748/console0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="avows - 192.168.18.41"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="10.4.1.0"/>
+         <property name="browser" value="Safari 26.1"/>
+         <property name="userFullName" value="Rifky Pahlevy"/>
+         <property name="hostAddress" value="192.168.18.41"/>
+         <property name="sessionId" value="72FFFC54-A57D-4BF2-ACD6-DFF3050FD121"/>
+         <property name="projectName" value="Katalon Certification"/>
+         <property name="seleniumVersion" value="4.34.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/Login - Copy (1)" time="17.332" classname="Test Cases/Login - Copy (1)" status="PASSED">
+         <system-out><![CDATA[16-02-2026T15:08:01 - [TEST_CASE][PASSED] - Test Cases/Login - Copy (1): Test Cases/Login - Copy (1)
+
+16-02-2026T15:08:02 - [TEST_STEP][PASSED] - openBrowser("https://academy.katalon.com/"): Browser is opened with url: 'https://academy.katalon.com/'
+
+16-02-2026T15:08:02 - [MESSAGE][INFO] - Starting 'Safari' driver
+
+16-02-2026T15:08:02 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+16-02-2026T15:08:08 - [MESSAGE][PASSED] - Browser is opened with url: 'https://academy.katalon.com/'
+
+16-02-2026T15:08:08 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+16-02-2026T15:08:19 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[16-02-2026T15:08:01 - [TEST_SUITE][PASSED] - web_login: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

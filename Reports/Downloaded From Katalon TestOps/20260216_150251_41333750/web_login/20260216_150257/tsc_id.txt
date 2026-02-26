@@ -1,0 +1,1 @@
+Test Suites/collect_web_login

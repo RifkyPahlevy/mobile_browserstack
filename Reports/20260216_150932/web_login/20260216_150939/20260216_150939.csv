@@ -1,0 +1,6 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+web_login,TestCloud - Windows - Firefox 148.0 Beta,,,16-02-2026 15:10:43,16-02-2026 15:11:39,56.245s,PASSED
+,,,,,,,
+Test Cases/Login - Copy (1),TestCloud - Windows - Firefox 148.0 Beta,,,16-02-2026 15:10:43,16-02-2026 15:11:39,56.073s,PASSED
+"openBrowser(""https://academy.katalon.com/"")",TestCloud - Windows - Firefox 148.0 Beta,,,16-02-2026 15:10:43,16-02-2026 15:11:36,52.963s,PASSED
+closeBrowser(),TestCloud - Windows - Firefox 148.0 Beta,,,16-02-2026 15:11:36,16-02-2026 15:11:39,2.968s,PASSED

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="web_login" time="6.998" tests="1" failures="0" errors="0">
+   <testsuite name="web_login" tests="1" failures="0" errors="0" time="6.998" skipped="0" timestamp="2026-02-16T06:41:34.297Z" hostname="avows - 192.168.18.41" id="Test Suites/web_login">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/avows/Desktop/Katalon Certification/Reports/20260216_134133/web_login/20260216_134133"/>
+         <property name="logFiles" value="/Users/avows/Desktop/Katalon Certification/Reports/20260216_134133/web_login/20260216_134133/execution0.log, /Users/avows/Desktop/Katalon Certification/Reports/20260216_134133/web_login/20260216_134133/console0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="avows - 192.168.18.41"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="10.4.1.0"/>
+         <property name="browser" value="Chrome 144.0.7559.133"/>
+         <property name="userFullName" value="Rifky Pahlevy"/>
+         <property name="hostAddress" value="192.168.18.41"/>
+         <property name="sessionId" value="690da71a7a52b180243c1ba1e4f126d0"/>
+         <property name="projectName" value="Katalon Certification"/>
+         <property name="seleniumVersion" value="4.34.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/Login - Copy (1)" time="6.84" classname="Test Cases/Login - Copy (1)" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) login":"Rifky"}]]></property>
+         </properties>
+         <system-out><![CDATA[16-02-2026T13:41:34 - [TEST_CASE][PASSED] - Test Cases/Login - Copy (1): Test Cases/Login - Copy (1)
+
+16-02-2026T13:41:34 - [TEST_STEP][PASSED] - openBrowser("https://academy.katalon.com/"): Browser is opened with url: 'https://academy.katalon.com/'
+
+16-02-2026T13:41:34 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+16-02-2026T13:41:34 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+16-02-2026T13:41:38 - [MESSAGE][PASSED] - Browser is opened with url: 'https://academy.katalon.com/'
+
+16-02-2026T13:41:38 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+16-02-2026T13:41:41 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[16-02-2026T13:41:34 - [TEST_SUITE][PASSED] - web_login: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

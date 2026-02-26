@@ -1,0 +1,28 @@
+2026-02-17 12:11:41.423 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: /Applications/Katalon Studio Enterprise.app/Contents/Eclipse/configuration/org.eclipse.osgi/131/0/.cp/resources/logback/logback-execution.xml
+2026-02-17 12:11:41.426 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: /Users/avows/Katalon Studio/katalon_testing/Include/config/log.properties
+2026-02-17 12:11:41.491 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/web_login
+2026-02-17 12:11:41.565 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Rifky Pahlevy
+2026-02-17 12:11:41.566 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Katalon Certification
+2026-02-17 12:11:41.566 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = avows - 192.168.18.24
+2026-02-17 12:11:41.567 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2026-02-17 12:11:41.567 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.18.24
+2026-02-17 12:11:41.567 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.1.0
+2026-02-17 12:11:41.798 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-02-17 12:11:41.799 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_1
+2026-02-17 12:11:42.037 DEBUG testcase.Login_1                         - 1: openBrowser("https://academy.katalon.com/dashboard/certifications/")
+2026-02-17 12:11:42.156 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-02-17 12:11:42.179 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Feb 17, 2026 12:11:44 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 17, 2026 12:11:44 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-02-17 12:11:45.073 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b306b28703d43cd7b7fa12d0e49b4207
+2026-02-17 12:11:45.074 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 144.0.7559.133
+2026-02-17 12:11:45.074 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-02-17 12:11:45.074 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-02-17 12:11:45.079 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-02-17 12:11:49.392 DEBUG testcase.Login_1                         - 2: closeBrowser()
+2026-02-17 12:11:49.549 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_1
+2026-02-17 12:11:49.572 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-02-17 12:11:49.572 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/web_login
+2026-02-17 12:11:49.572 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

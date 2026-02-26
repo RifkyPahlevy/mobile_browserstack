@@ -1,0 +1,7 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+web_login,TestCloud - Windows - Chrome 146.0.7670.2 Dev,,,16-02-2026 13:59:19,16-02-2026 13:59:55,35.417s,PASSED
+,,,,,,,
+Test Cases/Login - Copy (1),TestCloud - Windows - Chrome 146.0.7670.2 Dev,,,16-02-2026 13:59:19,16-02-2026 13:59:55,35.222s,PASSED
+"DATA BINDING - {""(Default) login"":""Rifky""}",,,,,,,
+"openBrowser(""https://academy.katalon.com/"")",TestCloud - Windows - Chrome 146.0.7670.2 Dev,,,16-02-2026 13:59:19,16-02-2026 13:59:53,33.404s,PASSED
+closeBrowser(),TestCloud - Windows - Chrome 146.0.7670.2 Dev,,,16-02-2026 13:59:53,16-02-2026 13:59:55,1.654s,PASSED

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="collect_web_login" time="118.517" tests="2" failures="0" errors="0">
+   <testsuite name="web_login" tests="1" failures="0" errors="0" time="58.416" skipped="0" timestamp="2026-02-16T08:09:42.590Z" hostname="avows - 192.168.18.41" id="Test Suites/web_login">
+      <properties>
+         <property name="deviceName"/>
+         <property name="devicePlatform" value="WINDOWS"/>
+         <property name="logFolder" value="/Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150932/web_login/20260216_150937"/>
+         <property name="logFiles" value="/Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150932/web_login/20260216_150937/execution0.log, /Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150932/web_login/20260216_150937/console0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="avows - 192.168.18.41"/>
+         <property name="remoteDriverUrl" value="testcloud.katalon.com/hub"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="remoteOS" value="Windows"/>
+         <property name="katalonVersion" value="10.4.1.0"/>
+         <property name="userFullName" value="Rifky Pahlevy"/>
+         <property name="sessionId" value="ae3673f37edbe6edf259e13c3d7546ca"/>
+         <property name="browserVersionType" value="Dev"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+         <property name="desiredCapabilities" value="{&#xa;  &quot;timeouts&quot;: {&#xa;    &quot;implicit&quot;: 0,&#xa;    &quot;pageLoad&quot;: 300000,&#xa;    &quot;script&quot;: 30000&#xa;  },&#xa;  &quot;se:cdpEnabled&quot;: false,&#xa;  &quot;goog:chromeOptions&quot;: {&#xa;    &quot;debuggerAddress&quot;: &quot;localhost:9225&quot;&#xa;  },&#xa;  &quot;webauthn:extension:credBlob&quot;: true,&#xa;  &quot;acceptInsecureCerts&quot;: false,&#xa;  &quot;browserVersion&quot;: &quot;146.0.7670.2&quot;,&#xa;  &quot;fedcm:accounts&quot;: true,&#xa;  &quot;kt:requestId&quot;: &quot;2d30fba3-1a40-4208-aa62-3812f3fffb5e&quot;,&#xa;  &quot;browserName&quot;: &quot;chrome&quot;,&#xa;  &quot;platformName&quot;: &quot;WINDOWS&quot;,&#xa;  &quot;setWindowRect&quot;: true,&#xa;  &quot;webauthn:extension:largeBlob&quot;: true,&#xa;  &quot;networkConnectionEnabled&quot;: false,&#xa;  &quot;chrome&quot;: {&#xa;    &quot;chromedriverVersion&quot;: &quot;146.0.7670.2 (e1b69f3442bc215bd78dc42426c6b3232b5cd8be-refs/branch-heads/7670@{#4})&quot;,&#xa;    &quot;userDataDir&quot;: &quot;C:\\Windows\\SystemTemp\\scoped_dir3392_507989416&quot;&#xa;  },&#xa;  &quot;goog:processID&quot;: 8432,&#xa;  &quot;kt:rid&quot;: &quot;2d30fba3-1a40-4208-aa62-3812f3fffb5e&quot;,&#xa;  &quot;pageLoadStrategy&quot;: &quot;normal&quot;,&#xa;  &quot;unhandledPromptBehavior&quot;: &quot;dismiss and notify&quot;,&#xa;  &quot;strictFileInteractability&quot;: false,&#xa;  &quot;se:bidiEnabled&quot;: false,&#xa;  &quot;proxy&quot;: {&#xa;    &quot;proxyType&quot;: &quot;UNSPECIFIED&quot;,&#xa;    &quot;autodetect&quot;: false&#xa;  },&#xa;  &quot;webauthn:extension:minPinLength&quot;: true,&#xa;  &quot;webauthn:extension:prf&quot;: true,&#xa;  &quot;katalon:caps&quot;: {&#xa;    &quot;executionId&quot;: &quot;8ce1f5ae-c480-4d6f-80d4-18e5f18ba8d8&quot;,&#xa;    &quot;executionSessionId&quot;: &quot;2d30fba3-1a40-4208-aa62-3812f3fffb5e&quot;&#xa;  },&#xa;  &quot;katalon:options&quot;: {&#xa;    &quot;executionId&quot;: &quot;8ce1f5ae-c480-4d6f-80d4-18e5f18ba8d8&quot;,&#xa;    &quot;executionMode&quot;: &quot;queue&quot;,&#xa;    &quot;executionSessionId&quot;: &quot;2d30fba3-1a40-4208-aa62-3812f3fffb5e&quot;,&#xa;    &quot;group&quot;: &quot;89495be2-6546-4058-9be9-2b10b8d58ae4&quot;,&#xa;    &quot;metadata&quot;: {&#xa;      &quot;usingTunnel&quot;: false,&#xa;      &quot;accountUuid&quot;: &quot;4048387f-9a40-4f29-b7c6-7b56c6641367&quot;,&#xa;      &quot;organizationId&quot;: &quot;3203247&quot;,&#xa;      &quot;projectId&quot;: &quot;3166318&quot;,&#xa;      &quot;channel&quot;: &quot;kse;v\u003d10.4.1&quot;&#xa;    },&#xa;    &quot;runFromTestCloud&quot;: true,&#xa;    &quot;tenant&quot;: &quot;KatalonStudio&quot;,&#xa;    &quot;tunnelMetadataId&quot;: &quot;527851e5-8717-49eb-8ef2-9a64b7acaa4f&quot;,&#xa;    &quot;userId&quot;: 1830230,&#xa;    &quot;usingTunnel&quot;: true&#xa;  },&#xa;  &quot;webauthn:virtualAuthenticators&quot;: true&#xa;}"/>
+         <property name="katalon:caps" value="{&#xa;  &quot;executionId&quot;: &quot;8ce1f5ae-c480-4d6f-80d4-18e5f18ba8d8&quot;,&#xa;  &quot;executionSessionId&quot;: &quot;2d30fba3-1a40-4208-aa62-3812f3fffb5e&quot;&#xa;}"/>
+         <property name="browser" value="Chrome 146.0.7670.2"/>
+         <property name="hostAddress" value="192.168.18.41"/>
+         <property name="projectName" value="Katalon Certification"/>
+         <property name="seleniumVersion" value="4.34.0"/>
+      </properties>
+      <testcase name="Test Cases/Login - Copy (1)" time="58.259" classname="Test Cases/Login - Copy (1)" status="PASSED">
+         <system-out><![CDATA[16-02-2026T15:09:42 - [TEST_CASE][PASSED] - Test Cases/Login - Copy (1): Test Cases/Login - Copy (1)
+
+16-02-2026T15:09:42 - [TEST_STEP][PASSED] - openBrowser("https://academy.katalon.com/"): Browser is opened with url: 'https://academy.katalon.com/'
+
+16-02-2026T15:09:42 - [MESSAGE][INFO] - User set preference: ['browserVersion', '146']
+
+16-02-2026T15:09:42 - [MESSAGE][INFO] - User set preference: ['browserName', 'chrome']
+
+16-02-2026T15:09:42 - [MESSAGE][INFO] - User set preference: ['platformName', 'windows']
+
+16-02-2026T15:09:42 - [MESSAGE][INFO] - User set preference: ['katalon:options', '{metadata={organizationId=3203247, accountId=1644401, channel=kse;v=10.4.1, projectId=3166318}, tunnelId=, executionMode=queue, browserVersionType=Dev, usingTunnel=true}']
+
+16-02-2026T15:09:42 - [MESSAGE][INFO] - Connecting to remote web server 'testcloud.katalon.com/hub' with type 'Selenium'
+
+16-02-2026T15:09:43 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+16-02-2026T15:10:29 - [MESSAGE][WARNING] - Your browser version or type does not support the BiDirectional WebDriver Protocol which is required for Smart Locator functionality. Please update your browser or switch to a compatible one.
+
+16-02-2026T15:10:29 - [MESSAGE][WARNING] - Your browser version or type does not support the BiDirectional WebDriver Protocol which is required for Smart Locator functionality. Please update your browser or switch to a compatible one.
+
+16-02-2026T15:10:29 - [MESSAGE][WARNING] - Your browser version or type does not support the BiDirectional WebDriver Protocol which is required for Smart Locator functionality. Please update your browser or switch to a compatible one.
+
+16-02-2026T15:10:39 - [MESSAGE][PASSED] - Browser is opened with url: 'https://academy.katalon.com/'
+
+16-02-2026T15:10:39 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+16-02-2026T15:10:41 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[16-02-2026T15:09:42 - [TEST_SUITE][PASSED] - web_login: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+   <testsuite name="web_login" tests="1" failures="0" errors="0" time="56.225" skipped="0" timestamp="2026-02-16T08:10:43.330Z" hostname="avows - 192.168.18.41" id="Test Suites/web_login">
+      <properties>
+         <property name="deviceName"/>
+         <property name="devicePlatform" value="WINDOWS"/>
+         <property name="logFolder" value="/Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150932/web_login/20260216_150939"/>
+         <property name="logFiles" value="/Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150932/web_login/20260216_150939/execution0.log, /Users/avows/Katalon Studio/katalon_testing/Reports/20260216_150932/web_login/20260216_150939/console0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="avows - 192.168.18.41"/>
+         <property name="remoteDriverUrl" value="testcloud.katalon.com/hub"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="remoteOS" value="Windows"/>
+         <property name="katalonVersion" value="10.4.1.0"/>
+         <property name="userFullName" value="Rifky Pahlevy"/>
+         <property name="sessionId" value="f82ea238-d8a6-4aca-9c2c-6e13bf8de09a"/>
+         <property name="browserVersionType" value="Beta"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+         <property name="desiredCapabilities" value="{&#xa;  &quot;moz:geckodriverVersion&quot;: &quot;0.34.0&quot;,&#xa;  &quot;timeouts&quot;: {&#xa;    &quot;implicit&quot;: 0,&#xa;    &quot;pageLoad&quot;: 300000,&#xa;    &quot;script&quot;: 30000&#xa;  },&#xa;  &quot;se:cdpEnabled&quot;: false,&#xa;  &quot;moz:headless&quot;: false,&#xa;  &quot;acceptInsecureCerts&quot;: true,&#xa;  &quot;browserVersion&quot;: &quot;148.0&quot;,&#xa;  &quot;kt:requestId&quot;: &quot;9800677d-8eb7-494a-8087-c50e5b1ded30&quot;,&#xa;  &quot;moz:processID&quot;: 10032,&#xa;  &quot;browserName&quot;: &quot;firefox&quot;,&#xa;  &quot;platformName&quot;: &quot;WINDOWS&quot;,&#xa;  &quot;setWindowRect&quot;: true,&#xa;  &quot;moz:profile&quot;: &quot;C:\\Users\\ltuser\\AppData\\Local\\Temp\\rust_mozprofile3BN8Hf&quot;,&#xa;  &quot;kt:rid&quot;: &quot;9800677d-8eb7-494a-8087-c50e5b1ded30&quot;,&#xa;  &quot;pageLoadStrategy&quot;: &quot;normal&quot;,&#xa;  &quot;unhandledPromptBehavior&quot;: &quot;dismiss and notify&quot;,&#xa;  &quot;strictFileInteractability&quot;: false,&#xa;  &quot;userAgent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0&quot;,&#xa;  &quot;moz:windowless&quot;: false,&#xa;  &quot;se:bidiEnabled&quot;: false,&#xa;  &quot;proxy&quot;: {&#xa;    &quot;proxyType&quot;: &quot;UNSPECIFIED&quot;,&#xa;    &quot;autodetect&quot;: false&#xa;  },&#xa;  &quot;moz:accessibilityChecks&quot;: false,&#xa;  &quot;katalon:caps&quot;: {&#xa;    &quot;executionId&quot;: &quot;17547648-bdbd-46a0-aa93-8b04cb773499&quot;,&#xa;    &quot;executionSessionId&quot;: &quot;9800677d-8eb7-494a-8087-c50e5b1ded30&quot;&#xa;  },&#xa;  &quot;moz:shutdownTimeout&quot;: 60000,&#xa;  &quot;moz:buildID&quot;: &quot;20260116090417&quot;,&#xa;  &quot;moz:platformVersion&quot;: &quot;10.0&quot;,&#xa;  &quot;katalon:options&quot;: {&#xa;    &quot;executionId&quot;: &quot;17547648-bdbd-46a0-aa93-8b04cb773499&quot;,&#xa;    &quot;executionMode&quot;: &quot;queue&quot;,&#xa;    &quot;executionSessionId&quot;: &quot;9800677d-8eb7-494a-8087-c50e5b1ded30&quot;,&#xa;    &quot;group&quot;: &quot;89495be2-6546-4058-9be9-2b10b8d58ae4&quot;,&#xa;    &quot;metadata&quot;: {&#xa;      &quot;usingTunnel&quot;: false,&#xa;      &quot;accountUuid&quot;: &quot;4048387f-9a40-4f29-b7c6-7b56c6641367&quot;,&#xa;      &quot;organizationId&quot;: &quot;3203247&quot;,&#xa;      &quot;projectId&quot;: &quot;3166318&quot;,&#xa;      &quot;channel&quot;: &quot;kse;v\u003d10.4.1&quot;&#xa;    },&#xa;    &quot;runFromTestCloud&quot;: true,&#xa;    &quot;tenant&quot;: &quot;KatalonStudio&quot;,&#xa;    &quot;tunnelMetadataId&quot;: &quot;527851e5-8717-49eb-8ef2-9a64b7acaa4f&quot;,&#xa;    &quot;userId&quot;: 1830230,&#xa;    &quot;usingTunnel&quot;: true&#xa;  },&#xa;  &quot;moz:webdriverClick&quot;: true&#xa;}"/>
+         <property name="katalon:caps" value="{&#xa;  &quot;executionId&quot;: &quot;17547648-bdbd-46a0-aa93-8b04cb773499&quot;,&#xa;  &quot;executionSessionId&quot;: &quot;9800677d-8eb7-494a-8087-c50e5b1ded30&quot;&#xa;}"/>
+         <property name="browser" value="Firefox 148.0"/>
+         <property name="hostAddress" value="192.168.18.41"/>
+         <property name="projectName" value="Katalon Certification"/>
+         <property name="seleniumVersion" value="4.34.0"/>
+      </properties>
+      <testcase name="Test Cases/Login - Copy (1)" time="56.073" classname="Test Cases/Login - Copy (1)" status="PASSED">
+         <system-out><![CDATA[16-02-2026T15:10:43 - [TEST_CASE][PASSED] - Test Cases/Login - Copy (1): Test Cases/Login - Copy (1)
+
+16-02-2026T15:10:43 - [TEST_STEP][PASSED] - openBrowser("https://academy.katalon.com/"): Browser is opened with url: 'https://academy.katalon.com/'
+
+16-02-2026T15:10:43 - [MESSAGE][INFO] - User set preference: ['browserVersion', '148']
+
+16-02-2026T15:10:43 - [MESSAGE][INFO] - User set preference: ['browserName', 'firefox']
+
+16-02-2026T15:10:43 - [MESSAGE][INFO] - User set preference: ['platformName', 'windows']
+
+16-02-2026T15:10:43 - [MESSAGE][INFO] - User set preference: ['katalon:options', '{metadata={organizationId=3203247, accountId=1644401, channel=kse;v=10.4.1, projectId=3166318}, tunnelId=, executionMode=queue, browserVersionType=Beta, usingTunnel=true}']
+
+16-02-2026T15:10:43 - [MESSAGE][INFO] - Connecting to remote web server 'testcloud.katalon.com/hub' with type 'Selenium'
+
+16-02-2026T15:10:43 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+16-02-2026T15:11:26 - [MESSAGE][WARNING] - Your browser version or type does not support the BiDirectional WebDriver Protocol which is required for Smart Locator functionality. Please update your browser or switch to a compatible one.
+
+16-02-2026T15:11:26 - [MESSAGE][WARNING] - Your browser version or type does not support the BiDirectional WebDriver Protocol which is required for Smart Locator functionality. Please update your browser or switch to a compatible one.
+
+16-02-2026T15:11:26 - [MESSAGE][WARNING] - Your browser version or type does not support the BiDirectional WebDriver Protocol which is required for Smart Locator functionality. Please update your browser or switch to a compatible one.
+
+16-02-2026T15:11:36 - [MESSAGE][PASSED] - Browser is opened with url: 'https://academy.katalon.com/'
+
+16-02-2026T15:11:36 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+16-02-2026T15:11:39 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[16-02-2026T15:10:43 - [TEST_SUITE][PASSED] - web_login: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>
